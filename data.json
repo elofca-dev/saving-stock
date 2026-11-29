@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:49:19+03:00",
+  "updatedAt": "2026-11-29T06:59:04+03:00",
   "source": "yfinance-approx",
   "prices": {
     "gram": {
@@ -1333,7 +1333,7 @@
     "YKBNK": 32.92,
     "ZOREN": 1.32
   },
-  "stocksUpdatedAt": "2026-11-29T02:49:19+03:00",
+  "stocksUpdatedAt": "2026-11-29T06:59:04+03:00",
   "stocksHistory": [
     {
       "t": "2026-08-31T23:43:24+03:00",

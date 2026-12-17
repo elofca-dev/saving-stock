@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-16T22:31:26+03:00",
+  "updatedAt": "2026-12-17T04:00:26+03:00",
   "source": "yfinance-approx",
   "prices": {
     "gram": {
-      "buy": 6025.61,
-      "sell": 6037.67
+      "buy": 6060.19,
+      "sell": 6072.33
     },
     "gram22": {
-      "buy": 5519.46,
-      "sell": 5530.51
+      "buy": 5551.14,
+      "sell": 5562.25
     },
     "ceyrek": {
-      "buy": 9755.46,
-      "sell": 9774.99
+      "buy": 9811.45,
+      "sell": 9831.1
     },
     "yarim": {
-      "buy": 19510.92,
-      "sell": 19549.98
+      "buy": 19622.91,
+      "sell": 19662.19
     },
     "tam": {
-      "buy": 38901.33,
-      "sell": 38979.21
+      "buy": 39124.61,
+      "sell": 39202.94
     },
     "cumhuriyet": {
-      "buy": 40166.71,
-      "sell": 40247.12
+      "buy": 40397.25,
+      "sell": 40478.13
     },
     "ons": {
-      "buy": 3655.34,
-      "sell": 3662.66,
+      "buy": 3674.22,
+      "sell": 3681.58,
       "currency": "USD"
     },
     "usd": {
-      "buy": 51.22,
-      "sell": 51.32
+      "buy": 51.25,
+      "sell": 51.35
     },
     "eur": {
-      "buy": 54.67,
-      "sell": 54.78
+      "buy": 54.8,
+      "sell": 54.91
     }
   },
   "history": [
@@ -1433,6 +1433,18 @@
       "ons": 3684.98,
       "usd": 51.33,
       "eur": 55.02
+    },
+    {
+      "t": "2026-12-17T04:00:26+03:00",
+      "gram": 6072.33,
+      "gram22": 5562.25,
+      "ceyrek": 9831.1,
+      "yarim": 19662.19,
+      "tam": 39202.94,
+      "cumhuriyet": 40478.13,
+      "ons": 3681.58,
+      "usd": 51.35,
+      "eur": 54.91
     }
   ],
   "stocks": {
@@ -1537,7 +1549,7 @@
     "YKBNK": 30.6,
     "ZOREN": 1.15
   },
-  "stocksUpdatedAt": "2026-12-16T22:31:26+03:00",
+  "stocksUpdatedAt": "2026-12-17T04:00:26+03:00",
   "stocksHistory": [
     {
       "t": "2026-08-31T23:43:24+03:00",
@@ -12662,6 +12674,109 @@
       "VESTL": 12.37,
       "YKBNK": 30.82,
       "ZOREN": 1.17
+    },
+    {
+      "t": "2026-12-17T04:00:26+03:00",
+      "AEFES": 15.07,
+      "AKBNK": 55.2,
+      "AKSA": 9.86,
+      "AKSEN": 60.65,
+      "ALARK": 102.6,
+      "ALTNY": 11.17,
+      "ANSGR": 20.92,
+      "ARCLK": 57.75,
+      "ASELS": 340.25,
+      "ASTOR": 148.5,
+      "BALSU": 6.61,
+      "BERA": 9.22,
+      "BIMAS": 382.75,
+      "BRSAN": 679.5,
+      "BRYAT": 1169.0,
+      "BSOKE": 5.1,
+      "BTCIM": 1.8,
+      "CANTE": 0.77,
+      "CCOLA": 79.45,
+      "CIMSA": 40.36,
+      "CVKMD": 10.3,
+      "CWENE": 15.0,
+      "DAPGM": 2.26,
+      "DOAS": 104.4,
+      "DOHOL": 18.01,
+      "DSTKF": 137.7,
+      "ECILC": 44.4,
+      "EFOR": 15.03,
+      "EKGYO": 14.8,
+      "ENERY": 16.14,
+      "ENJSA": 100.1,
+      "ENKAI": 75.75,
+      "EREGL": 29.5,
+      "ESEN": 1.64,
+      "EUPWR": 28.76,
+      "EUREN": 2.06,
+      "FENER": 1.69,
+      "FROTO": 60.4,
+      "GARAN": 136.1,
+      "GENIL": 4.21,
+      "GESAN": 25.66,
+      "GLRMK": 111.8,
+      "GRSEL": 200.3,
+      "GRTHO": 56.5,
+      "GSRAY": 0.64,
+      "GUBRF": 256.5,
+      "HALKB": 35.64,
+      "HEKTS": 1.39,
+      "IEYHO": 9.91,
+      "ISCTR": 11.01,
+      "ISMEN": 25.1,
+      "IZENR": 3.91,
+      "KCHOL": 178.1,
+      "KLRHO": 8.93,
+      "KRDMD": 34.6,
+      "KTLEV": 11.8,
+      "KUYAS": 9.69,
+      "MAGEN": 2.42,
+      "MAVI": 26.2,
+      "MGROS": 408.0,
+      "MIATK": 21.72,
+      "MPARK": 447.25,
+      "OBAMS": 2.92,
+      "ODAS": 3.43,
+      "ODINE": 59.15,
+      "OTKAR": 298.0,
+      "OYAKC": 17.33,
+      "PAHOL": 0.66,
+      "PASEU": 24.14,
+      "PATEK": 8.54,
+      "PETKM": 14.51,
+      "PGSUS": 162.2,
+      "PSGYO": 1.17,
+      "QUAGR": 1.4,
+      "RALYH": 4.59,
+      "REEDR": 2.04,
+      "SAHOL": 72.1,
+      "SARKY": 13.08,
+      "SASA": 1.22,
+      "SISE": 29.38,
+      "SKBNK": 2.88,
+      "SOKM": 35.52,
+      "TAVHL": 279.0,
+      "TCELL": 79.55,
+      "THYAO": 327.75,
+      "TKFEN": 180.9,
+      "TOASO": 278.75,
+      "TRALT": 33.14,
+      "TRENJ": 68.8,
+      "TRMET": 98.45,
+      "TSKB": 8.55,
+      "TTKOM": 41.2,
+      "TUKAS": 1.77,
+      "TUPRS": 324.75,
+      "TURSG": 2.61,
+      "ULKER": 58.45,
+      "VAKBN": 26.72,
+      "VESTL": 11.97,
+      "YKBNK": 30.6,
+      "ZOREN": 1.15
     }
   ]
 }

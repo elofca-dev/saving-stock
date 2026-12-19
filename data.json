@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:15:47+03:00",
+  "updatedAt": "2026-12-19T04:19:47+03:00",
   "source": "yfinance-approx",
   "prices": {
     "gram": {
@@ -36,8 +36,8 @@
       "sell": 51.42
     },
     "eur": {
-      "buy": 54.74,
-      "sell": 54.85
+      "buy": 55.13,
+      "sell": 55.24
     }
   },
   "history": [
@@ -1573,7 +1573,7 @@
     "YKBNK": 30.94,
     "ZOREN": 1.16
   },
-  "stocksUpdatedAt": "2026-12-19T01:15:47+03:00",
+  "stocksUpdatedAt": "2026-12-19T04:19:47+03:00",
   "stocksHistory": [
     {
       "t": "2026-08-31T23:43:24+03:00",
